@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Trailhead.Rentals.Tests/Trailhead.Rentals.Tests.csproj" />
+  <Project Path="Trailhead.Rentals/Trailhead.Rentals.csproj" />
+</Solution>

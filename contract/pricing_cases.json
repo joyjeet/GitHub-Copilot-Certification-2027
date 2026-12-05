@@ -1,0 +1,18 @@
+{
+  "_comment": "Shared pricing contract for the Python and C# implementations. All data is fictional.",
+  "cases": [
+    {"name": "one day tent", "item": "tent", "start": "2027-03-01", "end": "2027-03-02", "member": false, "days": 1, "subtotal": "18.00", "discount": "0.00", "total": "18.00"},
+    {"name": "three day kayak", "item": "kayak", "start": "2027-03-01", "end": "2027-03-04", "member": false, "days": 3, "subtotal": "127.50", "discount": "0.00", "total": "127.50"},
+    {"name": "six days: no weekly discount", "item": "tent", "start": "2027-03-01", "end": "2027-03-07", "member": false, "days": 6, "subtotal": "108.00", "discount": "0.00", "total": "108.00"},
+    {"name": "seven days: weekly discount", "item": "tent", "start": "2027-03-01", "end": "2027-03-08", "member": false, "days": 7, "subtotal": "126.00", "discount": "18.90", "total": "107.10"},
+    {"name": "member, short rental", "item": "stove", "start": "2027-03-01", "end": "2027-03-03", "member": true, "days": 2, "subtotal": "12.50", "discount": "1.25", "total": "11.25"},
+    {"name": "member and weekly: only the larger discount applies", "item": "kayak", "start": "2027-03-01", "end": "2027-03-11", "member": true, "days": 10, "subtotal": "425.00", "discount": "63.75", "total": "361.25"},
+    {"name": "rounding half up", "item": "stove", "start": "2027-03-01", "end": "2027-03-08", "member": false, "days": 7, "subtotal": "43.75", "discount": "6.56", "total": "37.19"}
+  ],
+  "errors": [
+    {"name": "unknown item", "item": "canoe", "start": "2027-03-01", "end": "2027-03-02", "member": false, "code": "UNKNOWN_ITEM"},
+    {"name": "end before start", "item": "tent", "start": "2027-03-05", "end": "2027-03-01", "member": false, "code": "INVALID_DATES"},
+    {"name": "zero days", "item": "tent", "start": "2027-03-01", "end": "2027-03-01", "member": false, "code": "INVALID_DATES"},
+    {"name": "too long", "item": "tent", "start": "2027-03-01", "end": "2027-05-01", "member": false, "code": "TOO_LONG"}
+  ]
+}

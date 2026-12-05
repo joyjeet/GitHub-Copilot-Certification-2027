@@ -1,0 +1,13 @@
+# Reference solution: repository-level content exclusion for Trailhead Gear Rentals (fictional).
+
+# Everything in or below the secrets folder at the repository root.
+- "/secrets/**"
+
+# Files called .env in any folder.
+- ".env"
+
+# Private key files in any folder.
+- "*.pem"
+
+# The shared pricing contract and everything below it.
+- "/contract/**"

@@ -1,0 +1,5 @@
+# Your repository-level content exclusion list for Trailhead Gear Rentals (fictional).
+# Format: one quoted path per line, for example:
+# - "/docs/private/**"
+#
+# TODO: add the paths for the secrets folder, .env files, .pem files and the contract folder.

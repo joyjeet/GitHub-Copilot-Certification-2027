@@ -1,0 +1,17 @@
+{
+  "_comment": "Expected weekend surcharges for Chapter 5. Items and dates are the cases of contract/pricing_cases.json (matched by name); the surcharge column is new and belongs to this exercise only. Rule: 25% of the daily rate for every charged day that is a Saturday or a Sunday; the return date is not charged; the total is rounded half up to cents. 2027-03-01 is a Monday. All data is fictional.",
+  "cases": [
+    {"name": "one day tent", "weekend_days": 0, "surcharge": "0.00"},
+    {"name": "three day kayak", "weekend_days": 0, "surcharge": "0.00"},
+    {"name": "six days: no weekly discount", "weekend_days": 1, "surcharge": "4.50"},
+    {"name": "seven days: weekly discount", "weekend_days": 2, "surcharge": "9.00"},
+    {"name": "member, short rental", "weekend_days": 0, "surcharge": "0.00"},
+    {"name": "member and weekly: only the larger discount applies", "weekend_days": 2, "surcharge": "21.25"},
+    {"name": "rounding half up", "weekend_days": 2, "surcharge": "3.13"}
+  ],
+  "extra": [
+    {"name": "kayak, Saturday only: 10.625 rounds half up", "item": "kayak", "start": "2027-03-06", "end": "2027-03-07", "weekend_days": 1, "surcharge": "10.63"},
+    {"name": "stove, Friday to Monday: return day not charged", "item": "stove", "start": "2027-03-05", "end": "2027-03-08", "weekend_days": 2, "surcharge": "3.13"},
+    {"name": "backpack, Sunday to Monday", "item": "backpack", "start": "2027-03-07", "end": "2027-03-08", "weekend_days": 1, "surcharge": "2.25"}
+  ]
+}

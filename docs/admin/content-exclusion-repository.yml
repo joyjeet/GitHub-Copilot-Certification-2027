@@ -1,0 +1,36 @@
+# Trailhead Gear Rentals (fictional) - REPOSITORY-level content exclusion for GitHub Copilot
+#
+# This file is a teaching copy. GitHub does not read it from the repository.
+# A repository administrator pastes the list below into:
+#   Repository > Settings > Copilot > Content exclusion > "Paths to exclude in this repository"
+# Requirements: the repository is owned by an organization with Copilot Business or
+# Copilot Enterprise. Personal repositories do not have this setting.
+#
+# Syntax (checked 2026-12-04):
+#   https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot
+#   - one path per line, in the form  - "/PATH/TO/DIRECTORY/OR/FILE"
+#   - a leading "/" anchors the path at the repository root
+#   - a name without a leading "/" matches anywhere in the repository
+#   - fnmatch patterns are allowed and are case insensitive
+#   - lines that start with "#" are comments
+#
+# Effect: no inline suggestions in these files, and their content does not inform
+# suggestions, chat responses or Copilot code review. It is NOT file-system security.
+
+# The shared pricing contract and everything below the contract folder.
+- "/contract/**"
+
+# Every file in or below a secrets folder at the repository root (fictional folder).
+- "/secrets/**"
+
+# Files called .env anywhere in this repository.
+- ".env"
+
+# Files whose names begin with "secret" anywhere in this repository.
+- "secret*"
+
+# Private key files anywhere in this repository.
+- "*.pem"
+
+# One single file: the deliberately vulnerable search module used in the security lab.
+- "/src/python/trailhead/search.py"

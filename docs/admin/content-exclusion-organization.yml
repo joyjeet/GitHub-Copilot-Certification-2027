@@ -1,0 +1,42 @@
+# Trailhead Gear Rentals (fictional) - ORGANIZATION-level content exclusion for GitHub Copilot
+#
+# This file is a teaching copy. GitHub does not read it from the repository.
+# An organization owner pastes the rules below into:
+#   Organization > Settings > Copilot > Content exclusion > "Repositories and paths to exclude"
+# The rules apply to users who get their Copilot seat from this organization.
+# Enterprise owners use the same syntax under AI controls > Copilot > Content exclusion,
+# and their rules apply to all Copilot users in the enterprise.
+#
+# Syntax (checked 2026-12-04):
+#   https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot
+#   REPOSITORY-REFERENCE:
+#     - "/PATH/TO/DIRECTORY/OR/FILE"
+#   - "*" as the reference means any file system root, inside or outside Git
+#   - a bare repository name means that repository in this organization
+#   - a full Git URL (https, git, ssh) matches however the repository was cloned
+#   - fnmatch patterns are allowed and are case insensitive
+#
+# YOUR-ORG and the repository names are placeholders. Replace them before use.
+# Note: the REST API for content exclusion does not keep comments or duplicate keys.
+
+# Everywhere, Git or not: environment files and private keys.
+"*":
+  - "**/.env"
+  - "**/*.pem"
+
+# In the trailhead-gear-rentals repository of this organization:
+trailhead-gear-rentals:
+  # The shared pricing contract folder.
+  - "/contract/**"
+  # Any secrets folder, at any depth.
+  - "**/secrets/**"
+
+# The same repository written as a full reference (useful for repositories outside the organization):
+https://github.com/YOUR-ORG/trailhead-billing.git:
+  # Files called customer-export.csv anywhere in that repository (fictional file).
+  - "customer-export.csv"
+
+# A repository called payroll in any organization on GitHub:
+git@github.com:*/payroll:
+  # Everything in the repository.
+  - "/**"

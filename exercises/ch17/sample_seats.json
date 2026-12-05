@@ -1,0 +1,12 @@
+{
+  "_note": "FICTIONAL sample shaped like the documented response of GET /orgs/{org}/copilot/billing/seats (fields reduced). Not real API output. Logins and dates are invented.",
+  "total_seats": 6,
+  "seats": [
+    {"created_at": "2026-06-02T09:00:00Z", "assignee": {"login": "ana-trailhead", "type": "User"}, "pending_cancellation_date": null, "last_activity_at": "2026-12-01T16:20:00Z", "last_activity_editor": "vscode", "plan_type": "business"},
+    {"created_at": "2026-06-02T09:00:00Z", "assignee": {"login": "bao-trailhead", "type": "User"}, "pending_cancellation_date": null, "last_activity_at": "2026-09-15T08:05:00Z", "last_activity_editor": "jetbrains", "plan_type": "business"},
+    {"created_at": "2026-08-20T11:30:00Z", "assignee": {"login": "chidi-trailhead", "type": "User"}, "pending_cancellation_date": null, "last_activity_at": null, "last_activity_editor": null, "plan_type": "business"},
+    {"created_at": "2026-07-01T10:00:00Z", "assignee": {"login": "dana-trailhead", "type": "User"}, "pending_cancellation_date": "2027-01-01", "last_activity_at": "2026-08-01T12:00:00Z", "last_activity_editor": "vscode", "plan_type": "business"},
+    {"created_at": "2026-11-28T14:00:00Z", "assignee": {"login": "emre-trailhead", "type": "User"}, "pending_cancellation_date": null, "last_activity_at": null, "last_activity_editor": null, "plan_type": "business"},
+    {"created_at": "2026-06-02T09:00:00Z", "assignee": {"login": "farah-trailhead", "type": "User"}, "pending_cancellation_date": null, "last_activity_at": "2026-11-04T00:00:00Z", "last_activity_editor": "vscode", "plan_type": "business"}
+  ]
+}

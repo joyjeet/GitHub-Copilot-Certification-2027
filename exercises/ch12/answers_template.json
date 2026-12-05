@@ -1,0 +1,6 @@
+{
+  "_how_to": "Replace every ? with a letter or key from README.md. Keep the quotes.",
+  "part_a_order": ["?", "?", "?", "?", "?", "?", "?"],
+  "part_a_inbound": ["?", "?", "?", "?"],
+  "part_b": {"S1": "?", "S2": "?", "S3": "?", "S4": "?", "S5": "?"}
+}

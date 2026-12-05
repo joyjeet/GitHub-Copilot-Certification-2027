@@ -1,0 +1,7 @@
+"""Chapter 17 test support: make the course package importable (the test loads seat_report.py by path)."""
+import sys
+from pathlib import Path
+
+SRC = Path(__file__).resolve().parents[2] / "src" / "python"
+if str(SRC) not in sys.path:
+    sys.path.insert(0, str(SRC))
